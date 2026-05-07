@@ -1,0 +1,8 @@
+torch>=2.1
+transformer_lens>=1.17
+circuitsvis>=1.43
+matplotlib>=3.7
+plotly>=5.17
+numpy>=1.24
+ipykernel>=6.25
+jupyter>=1.0
