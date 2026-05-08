@@ -1,0 +1,1 @@
+When the LLM processes the word ‘John’, its attention is directed toward ‘and’. When it reaches ‘to’, the attention shifts to ‘Mary’. While processing ‘gave’, the model again focuses primarily on ‘Mary’
