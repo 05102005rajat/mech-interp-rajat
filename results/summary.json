@@ -1,0 +1,164 @@
+{
+  "n_prompts": 200,
+  "seed": 0,
+  "device": "cpu",
+  "baseline_logit_diff_mean": 3.732325792312622,
+  "baseline_logit_diff_std": 1.5533639192581177,
+  "baseline_io_gt_s_accuracy": 0.9850000143051147,
+  "corrupted_only_logit_diff_mean": 0.05846002697944641,
+  "end_position_significant_heads": [
+    {
+      "layer": 7,
+      "head": 9,
+      "effect": 0.8900184631347656,
+      "attn_to_IO": 0.01740434393286705,
+      "attn_to_S1": 0.015413982793688774,
+      "attn_to_S2": 0.44065216183662415,
+      "role": "s_inhibition (candidate)"
+    },
+    {
+      "layer": 8,
+      "head": 6,
+      "effect": 1.3276422023773193,
+      "attn_to_IO": 0.022369418293237686,
+      "attn_to_S1": 0.019988324493169785,
+      "attn_to_S2": 0.8401130437850952,
+      "role": "s_inhibition (candidate)"
+    },
+    {
+      "layer": 8,
+      "head": 10,
+      "effect": 1.1203691959381104,
+      "attn_to_IO": 0.09499853104352951,
+      "attn_to_S1": 0.07351016253232956,
+      "attn_to_S2": 0.3856350779533386,
+      "role": "s_inhibition (candidate)"
+    },
+    {
+      "layer": 10,
+      "head": 7,
+      "effect": -1.6385972499847412,
+      "attn_to_IO": 0.7731938362121582,
+      "attn_to_S1": 0.05751386284828186,
+      "attn_to_S2": 0.04880421608686447,
+      "role": "negative_name_mover (candidate)"
+    },
+    {
+      "layer": 11,
+      "head": 10,
+      "effect": -0.9727122783660889,
+      "attn_to_IO": 0.6120949983596802,
+      "attn_to_S1": 0.0919920951128006,
+      "attn_to_S2": 0.07547161728143692,
+      "role": "negative_name_mover (candidate)"
+    }
+  ],
+  "s2_position_significant_heads": [
+    {
+      "layer": 3,
+      "head": 0,
+      "effect": 0.6860864162445068,
+      "attn_S2_to_S1": 0.7646846175193787,
+      "role": "duplicate_token/induction (candidate)"
+    },
+    {
+      "layer": 5,
+      "head": 5,
+      "effect": 1.3015341758728027,
+      "attn_S2_to_S1": 0.0046027726493775845,
+      "role": "unclear"
+    },
+    {
+      "layer": 5,
+      "head": 9,
+      "effect": 0.5092928409576416,
+      "attn_S2_to_S1": 0.02198600023984909,
+      "role": "unclear"
+    },
+    {
+      "layer": 6,
+      "head": 9,
+      "effect": 0.5581400394439697,
+      "attn_S2_to_S1": 0.010785031132400036,
+      "role": "unclear"
+    }
+  ],
+  "circuit_specs": [
+    [
+      7,
+      9,
+      14
+    ],
+    [
+      11,
+      10,
+      14
+    ],
+    [
+      6,
+      9,
+      10
+    ],
+    [
+      5,
+      9,
+      10
+    ],
+    [
+      8,
+      10,
+      14
+    ],
+    [
+      5,
+      5,
+      10
+    ],
+    [
+      8,
+      6,
+      14
+    ],
+    [
+      10,
+      7,
+      14
+    ],
+    [
+      3,
+      0,
+      10
+    ]
+  ],
+  "circuit_mean_ablation_logit_diff": -0.12666009366512299,
+  "random_control_ablation_logit_diffs": [
+    4.206282138824463,
+    3.22597599029541,
+    3.7809348106384277,
+    3.7550649642944336,
+    3.4120702743530273,
+    3.627255916595459,
+    3.788686752319336,
+    3.7766168117523193,
+    3.754502296447754,
+    3.7979445457458496,
+    3.8716797828674316,
+    3.733145236968994,
+    3.7754714488983154,
+    3.738894462585449,
+    3.772728204727173,
+    3.7393791675567627,
+    3.857698917388916,
+    3.7532498836517334,
+    3.76987361907959,
+    3.704188346862793
+  ],
+  "random_control_mean": 3.742082178592682,
+  "random_control_std": 0.17984783165208318,
+  "circuit_vs_random_zscore": -21.511196557709667,
+  "top_head_for_attention_plot": {
+    "layer": 10,
+    "head": 7
+  },
+  "total_runtime_sec": 662.2846698760986
+}
